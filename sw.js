@@ -1,11 +1,11 @@
 // Service worker of Despeses (generated at build time from web/sw-template.js; do not edit dist/sw.js).
 // Everything the app needs is cached on install, so it opens and works with no connection. The data itself
 // never goes through here: it lives in the browser's IndexedDB.
-const CACHE = 'despeses-97316fa06d39'
+const CACHE = 'despeses-13fe1e7bff98'
 const ASSETS = [
   "./",
   "./assets/index-BbxSZlKq.css",
-  "./assets/index-Dix1Yw42.js",
+  "./assets/index-CmM2TfkP.js",
   "./assets/manrope-DIRNzeTG.ttf",
   "./favicon.svg",
   "./icons/apple-touch-icon.png",
